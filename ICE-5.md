@@ -17,11 +17,16 @@
 
 # SimpleContactApp 
 
+### Home Page
+![](https://github.com/Avinash236/Android_Projects/blob/master/ContactsApp/documentation/s0.jpg)
+
 ### Displaying the contacts that were added.
 ![](https://github.com/Avinash236/Android_Projects/blob/master/ContactsApp/documentation/s1.png)
 
 ### Editing the contact that was previously added.
 ![](https://github.com/Avinash236/Android_Projects/blob/master/ContactsApp/documentation/s2.png)
+
+
 
 
 
