@@ -7,9 +7,9 @@
 ### Asking que 2
 ![](https://github.com/Avinash236/Android_Projects/blob/master/speech%20to%20text/Android-Speech-to-Text-Example-master/Android-Speech-to-Text-Example-master/documentation/m2.jpeg)
 ### Asking que 3
-https://github.com/Avinash236/Android_Projects/blob/master/speech%20to%20text/Android-Speech-to-Text-Example-master/Android-Speech-to-Text-Example-master/documentation/m3.jpeg
+![](https://github.com/Avinash236/Android_Projects/blob/master/speech%20to%20text/Android-Speech-to-Text-Example-master/Android-Speech-to-Text-Example-master/documentation/m3.jpeg)
 ### Asking que 4
-https://github.com/Avinash236/Android_Projects/blob/master/speech%20to%20text/Android-Speech-to-Text-Example-master/Android-Speech-to-Text-Example-master/documentation/m4.jpeg
+![](https://github.com/Avinash236/Android_Projects/blob/master/speech%20to%20text/Android-Speech-to-Text-Example-master/Android-Speech-to-Text-Example-master/documentation/m4.jpeg)
 
 ## Code Snippets
 
