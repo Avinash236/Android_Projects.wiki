@@ -9,7 +9,7 @@
 ![](https://github.com/Avinash236/Android_Projects/blob/master/InsertCalendarEvent/Documentation/1.jpeg)
 ### New Key Store
 ![](https://github.com/Avinash236/Android_Projects/blob/master/InsertCalendarEvent/Documentation/b.jpeg)
-### Genearated APK file
+### Generated APK file
 ![](https://github.com/Avinash236/Android_Projects/blob/master/InsertCalendarEvent/Documentation/2.jpeg)
 ### Code Snippet
 ![](https://github.com/Avinash236/Android_Projects/blob/master/InsertCalendarEvent/Documentation/a.png)
